@@ -1,0 +1,10 @@
+https://019ea25b-20b2-7d0b-b86a-5858eb0c6a99.arena.site/
+
+this one is i am arena webapp link 
+
+https://optioncalculatorbyshivam.netlify.app/
+
+this one is netlify webapp link and it is publish by account shivam.suhane87@gmail.com 
+
+this version of app is not intregated with google login 
+
